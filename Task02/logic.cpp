@@ -12,7 +12,7 @@
 int count_negetive_elements(int array[], int size) {
 
 	if (size <= 0) {
-		return -1;
+		return -1; 
 	}
 
 	int count = 0;
